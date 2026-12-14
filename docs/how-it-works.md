@@ -82,7 +82,7 @@ Every run writes to `shakedown-report/`:
 | `<robot>-<date>.html` | The report: score, diagnostics, a plot for every test, per-joint details, method used |
 | `<robot>-<date>.json` | Raw results, metrics and metadata, for your own analysis or CI |
 
-If an earlier run of the same robot exists, the report includes a comparison. Shakedown then asks whether to submit the result to the [leaderboard](../README.md#leaderboard); the default is no.
+If an earlier run of the same robot exists, the report includes a comparison. Shakedown then asks whether to submit the result to the [leaderboard](cli.md#leaderboard); the default is no.
 
 ## Durations
 

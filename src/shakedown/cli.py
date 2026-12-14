@@ -11,7 +11,7 @@ from shakedown.profiles import builtin_profiles
 NOT_YET = (
     "shakedown {command} arrives with v0.1. This is a Developer Preview: robot profiles "
     "and simulation demos are available now. Roadmap: "
-    "https://github.com/Pulsar-Robotics/shakedown#roadmap"
+    "https://github.com/Pulsar-Robotics/shakedown/blob/main/docs/roadmap.md"
 )
 
 
