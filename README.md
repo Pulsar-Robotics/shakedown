@@ -41,19 +41,8 @@
   </tr>
 </table>
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="media/cli-so101.gif" alt="Shakedown's minimal terminal output: each suite with a progress bar, then its result, then a summary">
-      <br/><b>Terminal</b> (default) · works over SSH and in CI<br/><code>shakedown run --robot so101</code>
-    </td>
-    <td width="50%" align="center">
-      <img src="media/demo-so101.gif" alt="Shakedown's full window: 3D view of the robot, suite list, live charts and a summary card">
-      <br/><b>Full window</b> · 3D view and live charts<br/><code>shakedown run --robot so101 --viz</code>
-    </td>
-  </tr>
-</table>
-<p align="center"><sub>Same command, any embodiment, two ways to watch it. Real MuJoCo simulations: every curve and number is measured from the simulation, and reflects each simulation model rather than the real robot. Robot motion plays at 2× speed. <a href="scripts/demo/">How the demos are made</a>.</sub></p>
+
+<p align="center"><sub>Same command, any embodiment. Real MuJoCo simulations: every curve and number is measured from the simulation, and reflects each simulation model rather than the real robot. Robot motion plays at 2× speed. <a href="scripts/demo/">How the demos are made</a>.</sub></p>
 
 > [!NOTE]
 > **Developer Preview.** Robot profiles, the test protocol and the simulation demos are available today; runs on real hardware arrive with v0.1. We are calibrating the tests with a small group of early-access labs.
@@ -78,6 +67,22 @@ shakedown diff before.json after.json    # did the repair work?
 ```
 
 Shakedown runs on Linux with Python 3.10+. Each robot's setup is in [Getting started](docs/getting-started.md); read the [safety guide](docs/safety.md) before your first run on real hardware.
+
+
+Watch a run in your terminal, or add `--viz` for the full window:
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="media/cli-so101.gif" alt="Shakedown's minimal terminal output: each suite with a progress bar, then its result, then a summary">
+      <br/><b>Terminal</b> (default) · works over SSH and in CI<br/><code>shakedown run --robot so101</code>
+    </td>
+    <td width="50%" align="center">
+      <img src="media/demo-so101.gif" alt="Shakedown's full window: 3D view of the robot, suite list, live charts and a summary card">
+      <br/><b>Full window</b> · 3D view and live charts<br/><code>shakedown run --robot so101 --viz</code>
+    </td>
+  </tr>
+</table>
 
 ## What it tests
 
