@@ -56,7 +56,7 @@
 <p align="center"><sub>Same command, any embodiment, two ways to watch it. Real MuJoCo simulations: every curve and number is measured from the simulation, and reflects each simulation model rather than the real robot. Robot motion plays at 2× speed. <a href="scripts/demo/">How the demos are made</a>.</sub></p>
 
 > [!NOTE]
-> **Developer Preview.** Robot profiles, the test protocol and the simulation demos are available today; runs on real hardware arrive with v0.1. We are calibrating the tests with a small group of early-access labs. [Join the early-access program](https://github.com/Pulsar-Robotics/shakedown/discussions) to get your robot in.
+> **Developer Preview.** Robot profiles, the test protocol and the simulation demos are available today; runs on real hardware arrive with v0.1. We are calibrating the tests with a small group of early-access labs.
 
 Every robot drifts. Gears wear, screws loosen, a motor runs hot, and the policy you train quietly learns the noise. **Shakedown** catches it in about ten minutes: one command checks that an arm, a hand or a humanoid is set up right, stress-tests every joint, and turns the measurements into plain-language diagnostics.
 
