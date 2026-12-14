@@ -1,4 +1,4 @@
-"""Shakedown: benchmark and stress-test any robot."""
+"""Shakedown: set up and stress-test any robot."""
 
 from importlib.metadata import PackageNotFoundError, version
 

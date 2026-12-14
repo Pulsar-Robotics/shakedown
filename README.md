@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<h3 align="center">Benchmark and stress-test any robot. One command, one score, one report.</h3>
+<h3 align="center">Set up and stress-test any robot. One command, one report.</h3>
 
 <p align="center">
   <a href="https://github.com/Pulsar-Robotics/shakedown/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Pulsar-Robotics/shakedown/actions/workflows/ci.yml/badge.svg"></a>
@@ -58,12 +58,12 @@
 > [!NOTE]
 > **Developer Preview.** Robot profiles, the test protocol and the simulation demos are available today; runs on real hardware arrive with v0.1. We are calibrating the tests with a small group of early-access labs. [Join the early-access program](https://github.com/Pulsar-Robotics/shakedown/discussions) to get your robot in.
 
-Every robot drifts. Gears wear, screws loosen, a motor runs hot, and the policy you train quietly learns the noise. **Shakedown** catches it in about ten minutes: one command takes an arm, a hand or a humanoid through a standard set of tests, turns the measurements into plain-language diagnostics, and gives you a score you can compare across robots, labs and time.
+Every robot drifts. Gears wear, screws loosen, a motor runs hot, and the policy you train quietly learns the noise. **Shakedown** catches it in about ten minutes: one command checks that an arm, a hand or a humanoid is set up right, stress-tests every joint, and turns the measurements into plain-language diagnostics.
 
 - **Any robot.** Built on LeRobot, ROS 2 and the manufacturers' SDKs. Bimanual setups test both arms, mirrored.
 - **Diagnostics, not just numbers.** *"Joint 3: friction peak near +40°, check horn screw and cable routing."*
 - **Simulation first.** Every test runs in MuJoCo, and `--dry-run` previews each motion before the hardware moves.
-- **Comparable.** The same protocol on every robot, a history of every run, and a fleet to compare against.
+- **History.** Every run is saved, so you can see what changed after a repair, a crash or a month of use.
 
 ## Quick start
 

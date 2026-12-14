@@ -5,13 +5,13 @@ build-backend = "hatchling.build"
 [project]
 name = "robot-shakedown"
 version = "0.0.1"
-description = "Benchmark and stress-test any robot. One command, one score, one report."
+description = "Set up and stress-test any robot. One command, one report."
 readme = "README.md"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
 requires-python = ">=3.10"
 authors = [{ name = "Pulsar Robotics" }]
-keywords = ["robotics", "benchmark", "diagnostics", "lerobot", "mujoco", "humanoid", "robot-arm"]
+keywords = ["robotics", "stress-test", "setup", "diagnostics", "lerobot", "mujoco", "humanoid", "robot-arm"]
 classifiers = [
   "Development Status :: 2 - Pre-Alpha",
   "Intended Audience :: Science/Research",

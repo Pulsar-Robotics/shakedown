@@ -32,7 +32,7 @@ def _not_yet(args: argparse.Namespace) -> int:
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="shakedown",
-        description="Benchmark and stress-test any robot. One command, one score, one report.",
+        description="Set up and stress-test any robot. One command, one report.",
     )
     parser.add_argument("--version", action="version", version=f"shakedown {__version__}")
     sub = parser.add_subparsers(dest="command", required=True)
