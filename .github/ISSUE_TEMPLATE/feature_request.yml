@@ -1,0 +1,22 @@
+name: Feature or new test
+description: Suggest a feature, or a test that would have caught a real problem
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What went wrong on your robot, or what you couldn't measure
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: The test or feature you have in mind, and what it would measure
+    validations:
+      required: true
+  - type: textarea
+    id: robots
+    attributes:
+      label: Robots concerned

@@ -1,0 +1,55 @@
+name: Bug report
+description: Something went wrong while running Shakedown
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! If the robot did something unsafe, please also read [SECURITY.md](https://github.com/Pulsar-Robotics/shakedown/blob/main/SECURITY.md).
+  - type: input
+    id: robot
+    attributes:
+      label: Robot
+      description: Profile id and hardware revision
+      placeholder: so101, follower arm, bought assembled
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      options: [Real hardware, Simulation, Dry run]
+    validations:
+      required: true
+  - type: input
+    id: command
+    attributes:
+      label: Command
+      placeholder: shakedown run --robot so101
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you expected, and what happened instead
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Terminal output
+      render: text
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Output of `shakedown --version`, `python --version`, your OS and adapter version (LeRobot, pylibfranka...)
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Run report
+      description: Attach the JSON file from `shakedown-report/` if one was produced

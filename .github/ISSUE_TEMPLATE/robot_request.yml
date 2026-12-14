@@ -1,0 +1,37 @@
+name: Robot support request
+description: Ask for a new robot, or offer to add one
+labels: [robot-support]
+body:
+  - type: input
+    id: robot
+    attributes:
+      label: Robot
+      placeholder: AgileX Piper
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options: [Arm, Hand, Humanoid, Mobile manipulator, Mobile base]
+    validations:
+      required: true
+  - type: textarea
+    id: interface
+    attributes:
+      label: Software interface
+      description: LeRobot support, ROS 2 driver, official SDK (with links)
+    validations:
+      required: true
+  - type: textarea
+    id: model
+    attributes:
+      label: Simulation model
+      description: Link to a URDF or MJCF model and its license, if one exists
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Can you help?
+      options:
+        - label: I own this robot and can test a profile on real hardware
+        - label: I can write the profile and open a PR

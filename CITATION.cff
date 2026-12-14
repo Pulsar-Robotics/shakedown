@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use Shakedown in your research, please cite it as below."
+title: "Shakedown: an open benchmark and stress test for robots"
+type: software
+authors:
+  - name: "Pulsar Robotics"
+repository-code: "https://github.com/Pulsar-Robotics/shakedown"
+url: "https://github.com/Pulsar-Robotics/shakedown"
+license: Apache-2.0
+keywords:
+  - robotics
+  - benchmark
+  - diagnostics
+  - robot arm
+  - humanoid
