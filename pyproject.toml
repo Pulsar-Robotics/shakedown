@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "robot-shakedown"
 version = "0.0.1"
-description = "Set up and stress-test any robot. One command, one report."
+description = "Set up and stress-test robots. One command, one report."
 readme = "README.md"
 license = "Apache-2.0"
 license-files = ["LICENSE"]

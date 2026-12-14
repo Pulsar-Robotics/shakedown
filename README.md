@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<h3 align="center">Set up and stress-test any robot. One command, one report.</h3>
+<h3 align="center">Set up and stress-test robots. One command, one report.</h3>
 
 <p align="center">
   <a href="https://github.com/Pulsar-Robotics/shakedown/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Pulsar-Robotics/shakedown/actions/workflows/ci.yml/badge.svg"></a>
