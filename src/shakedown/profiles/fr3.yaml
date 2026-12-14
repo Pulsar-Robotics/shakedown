@@ -1,0 +1,24 @@
+# Franka Research 3 (also works with the older Franka Panda / FER).
+# Requires a real-time kernel. Shakedown leaves Franka's own reflexes and
+# collision thresholds active.
+id: fr3
+name: Franka FR3
+type: arm
+dof: 7
+adapter: native
+adapter_config:
+  driver: pylibfranka
+  robot_ip: 172.16.0.2
+model:
+  sim: mujoco
+  license: Apache-2.0
+capabilities:
+  - joint_position
+  - joint_torque
+  - control_rate_1khz
+safety:
+  speed_scale: 0.3
+  max_motor_temperature_c: 60
+  joint_limit_margin_deg: 5
+suites: [joint_health, repeatability, tracking, latency, tasks]
+opt_in_suites: [endurance, payload]

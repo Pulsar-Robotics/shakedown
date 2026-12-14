@@ -1,0 +1,27 @@
+# OpenArm (Enactic): 7-DoF arm with a parallel gripper, Damiao motors over CAN-FD.
+# Each motor has two encoders (output and rotor), which lets joint_health
+# measure backlash directly.
+# Bimanual: both arms go through every suite, mirrored and at the same time.
+id: openarm
+name: OpenArm
+type: arm
+arms: [right, left]     # bimanual: both arms are always tested
+dof: 8                  # 7 arm joints + gripper, per arm
+adapter: lerobot        # moves to the native adapter (openarm_can) for 1 kHz suites
+adapter_config:
+  robot_type: openarm
+  can_interface: can0
+model:
+  sim: mujoco
+  license: Apache-2.0
+capabilities:
+  - joint_position
+  - dual_encoder
+  - motor_torque_estimate
+  - motor_temperature
+safety:
+  speed_scale: 0.4
+  max_motor_temperature_c: 60
+  joint_limit_margin_deg: 5
+suites: [joint_health, repeatability, tracking, latency, tasks]
+opt_in_suites: [endurance, payload]

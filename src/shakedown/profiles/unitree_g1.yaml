@@ -1,0 +1,25 @@
+# Unitree G1 humanoid (23- and 29-DoF variants).
+# Tested on a gantry, feet off the ground: legs, waist and arms joint by joint.
+# Balance and walking come with the locomotion suites.
+id: unitree_g1
+name: Unitree G1
+type: humanoid
+adapter: lerobot
+adapter_config:
+  robot_type: unitree_g1
+  variant: 29dof        # or 23dof
+  mode: gantry
+model:
+  sim: mujoco
+  license: BSD-3-Clause
+capabilities:
+  - joint_position
+  - motor_temperature
+  - joint_torque_estimate
+safety:
+  speed_scale: 0.3
+  max_motor_temperature_c: 60
+  joint_limit_margin_deg: 8
+  require_dry_run: true
+suites: [joint_health, repeatability, tracking, latency]
+opt_in_suites: [endurance]

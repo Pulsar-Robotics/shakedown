@@ -1,0 +1,22 @@
+# Wuji Hand: 20-DoF dexterous hand, 4 joints per finger, controlled over USB.
+# Hands use the dedicated `hand` suite instead of arm repeatability and tasks.
+id: wuji_hand
+name: Wuji Hand
+type: hand
+dof: 20
+adapter: native
+adapter_config:
+  driver: wujihandpy
+  side: right           # or left
+model:
+  sim: mujoco
+  license: MIT
+capabilities:
+  - joint_position
+  - joint_effort
+safety:
+  speed_scale: 0.5
+  max_motor_temperature_c: 55
+  joint_limit_margin_deg: 3
+suites: [joint_health, tracking, latency, hand]
+opt_in_suites: [endurance]

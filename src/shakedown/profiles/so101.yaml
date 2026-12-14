@@ -1,0 +1,24 @@
+# SO-101 follower arm (TheRobotStudio / Hugging Face).
+# 6 Feetech STS3215 servos: 5 arm joints and 1 gripper.
+id: so101
+name: SO-101
+type: arm
+dof: 6
+adapter: lerobot
+adapter_config:
+  robot_type: so101_follower
+  port: auto            # or a path such as /dev/ttyACM0
+model:
+  sim: mujoco
+  license: Apache-2.0
+capabilities:
+  - joint_position
+  - motor_temperature
+  - motor_current
+  - motor_voltage
+safety:                 # Shakedown's own conservative caps, on top of the robot's limits
+  speed_scale: 0.5
+  max_motor_temperature_c: 55
+  joint_limit_margin_deg: 5
+suites: [joint_health, repeatability, tracking, latency, tasks]
+opt_in_suites: [endurance, payload]
