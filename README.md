@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/Pulsar-Robotics/shakedown/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Pulsar-Robotics/shakedown/actions/workflows/ci.yml/badge.svg"></a>
-  <a href="https://pypi.org/project/robot-shakedown/"><img alt="PyPI" src="https://img.shields.io/pypi/v/robot-shakedown?color=FF5A1F"></a>
+  <a href="https://pypi.org/project/robot-shakedown/"><img alt="PyPI" src="https://img.shields.io/pypi/v/robot-shakedown?color=D9EF97"></a>
   <a href="https://pypi.org/project/robot-shakedown/"><img alt="Python" src="https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-blue"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-Apache%202.0-green"></a>
   <img alt="Status" src="https://img.shields.io/badge/status-developer%20preview-blue">
