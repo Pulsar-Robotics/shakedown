@@ -1,0 +1,61 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "robot-shakedown"
+version = "0.0.1"
+description = "Benchmark and stress-test any robot. One command, one score, one report."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Pulsar Robotics" }]
+keywords = ["robotics", "benchmark", "diagnostics", "lerobot", "mujoco", "humanoid", "robot-arm"]
+classifiers = [
+  "Development Status :: 2 - Pre-Alpha",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Developers",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "numpy>=1.24",
+  "pyyaml>=6.0",
+  "mujoco>=3.1",
+]
+
+[project.optional-dependencies]
+lerobot = ["lerobot"]
+franka = ["pylibfranka"]
+wuji = ["wujihandpy"]
+dev = ["pytest>=8", "ruff>=0.6", "pre-commit>=3.7"]
+
+[project.scripts]
+shakedown = "shakedown.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Pulsar-Robotics/shakedown"
+Documentation = "https://github.com/Pulsar-Robotics/shakedown/tree/main/docs"
+Issues = "https://github.com/Pulsar-Robotics/shakedown/issues"
+Changelog = "https://github.com/Pulsar-Robotics/shakedown/blob/main/CHANGELOG.md"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/shakedown"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/**" = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

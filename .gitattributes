@@ -1,0 +1,7 @@
+# Binary media: no diffs, no line-ending conversion
+*.gif binary
+*.mp4 binary
+*.png binary
+
+# Keep demo tooling out of the repository language stats
+scripts/demo/** linguist-documentation
